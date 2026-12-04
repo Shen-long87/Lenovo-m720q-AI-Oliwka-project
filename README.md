@@ -1,4 +1,4 @@
-# Lenovo-m720q-AI-Oliwka-projct
+# Lenovo-m720q-AI-Oliwka-project
 Budowa Droida AI
 
 # NEUTRIVOX — AI Oliwka 🤖
