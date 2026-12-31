@@ -234,7 +234,8 @@ NEUTRIVOX/
 
 🛠️ 8. Status projektu
 
-Element| Status
+| Element | Status |
+
 1. Lenovo ThinkCentre M720q| ✅
 2. Intel Core i5-8500T| ✅
 3. RAM 32 GB DDR4| ✅
@@ -246,7 +247,7 @@ Element| Status
 9. Mikrofon| 🔧 Integracja
 10. Głośniki| 📋 Planowane
 11. System zasilania| ✅ Rozwiązane
-12. Raspberry Pi Pico| 📋 Rozbudowa
+12.Raspberry Pi Pico| 📋 Rozbudowa
 13. Mechanika i napędy| 📋 W budowie
 
 Legenda:
