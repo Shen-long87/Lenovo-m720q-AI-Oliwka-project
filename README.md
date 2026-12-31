@@ -185,6 +185,7 @@ Główne założenia:
 
 Planowana organizacja projektu:
 
+```
 NEUTRIVOX/
 │
 ├── hardware/
@@ -217,6 +218,7 @@ NEUTRIVOX/
 │   └── development/
 │
 └── README.md
+```
 
 ---
 
