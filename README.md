@@ -235,19 +235,19 @@ NEUTRIVOX/
 🛠️ 8. Status projektu
 
 Element| Status
-Lenovo ThinkCentre M720q| ✅
-Intel Core i5-8500T| ✅
-RAM 32 GB DDR4| ✅
-ASUS GTX 1660 SUPER 6 GB| ✅
-Google Coral M.2 A+E| 🔧 Integracja
-Linux Mint 22.3| ✅
-Docker i infrastruktura AI| 🔧 Rozwój
-Kamera Logitech C270| 🔧 Integracja
-Mikrofon| 🔧 Integracja
-Głośniki| 📋 Planowane
-System zasilania| ✅ Rozwiązane
-Raspberry Pi Pico| 📋 Rozbudowa
-Mechanika i napędy| 📋 W budowie
+1. Lenovo ThinkCentre M720q| ✅
+2. Intel Core i5-8500T| ✅
+3. RAM 32 GB DDR4| ✅
+4. ASUS GTX 1660 SUPER 6 GB| ✅
+5. Google Coral M.2 A+E| 🔧 Integracja
+6. Linux Mint 22.3| ✅
+7. Docker i infrastruktura AI| 🔧 Rozwój
+8. Kamera Logitech C270| 🔧 Integracja
+9. Mikrofon| 🔧 Integracja
+10. Głośniki| 📋 Planowane
+11. System zasilania| ✅ Rozwiązane
+12. Raspberry Pi Pico| 📋 Rozbudowa
+13. Mechanika i napędy| 📋 W budowie
 
 Legenda:
 
