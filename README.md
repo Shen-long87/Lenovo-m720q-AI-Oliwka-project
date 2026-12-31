@@ -47,11 +47,10 @@ Celem jest optymalizacja wykorzystania zasobów sprzętowych poprzez przydzielan
 
 System sensoryczny odpowiada za pozyskiwanie informacji z otoczenia i umożliwia robotowi interakcję z człowiekiem.
 
-
 2.1. Wzrok — kamera i analiza obrazu
 
 Kamera Logitech C270 HD:
-```
+
 - Rozdzielczość: 1280 × 720.
 - Interfejs: USB.
 - Wbudowany mikrofon.
@@ -60,7 +59,6 @@ Kamera Logitech C270 HD:
 Akcelerator Google Coral Edge TPU:
 
 Moduł Coral będzie współpracował z kamerą jako wyspecjalizowany akcelerator analizy obrazu.
-
 
 Planowane funkcje:
 
