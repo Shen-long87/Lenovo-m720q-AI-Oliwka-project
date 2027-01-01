@@ -1,5 +1,7 @@
 NEUTRIVOX — AI Oliwka 🤖
 
+Budowa Droida Autonomicznego AI Oiwka
+
 Autorski projekt humanoidalnego droida domowego z lokalną sztuczną inteligencją.
 
 NEUTRIVOX to projekt autonomicznego robota o wysokości około 120 cm, inspirowanego stylistyką BD-1. Jego głównym założeniem jest stworzenie lokalnego systemu AI, który będzie posiadał własną percepcję otoczenia, komunikację głosową, zdolność podejmowania decyzji oraz możliwość interakcji z człowiekiem.
