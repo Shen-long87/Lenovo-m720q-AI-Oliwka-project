@@ -1,6 +1,6 @@
 NEUTRIVOX — AI Oliwka 🤖
 
-Budowa Droida Autonomicznego AI Oiwka
+Budowa Droida Autonomicznego AI Oliwka
 
 Autorski projekt humanoidalnego droida domowego z lokalną sztuczną inteligencją.
 
